@@ -5,3 +5,6 @@ This database contains all legal 8-ply positions in the game of connect-4 in whi
 
 Cool Haskell RNN library
 - [grenade](https://github.com/HuwCampbell/grenade)
+
+AI 4 Ruby
+- [ai4r](https://github.com/SergioFierens/ai4r)
