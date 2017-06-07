@@ -8,3 +8,6 @@ Cool Haskell RNN library
 
 AI 4 Ruby
 - [ai4r](https://github.com/SergioFierens/ai4r)
+
+Ruby Chess
+- [sebhtml/ruby_chess](https://github.com/sebhtml/ruby_chess)
