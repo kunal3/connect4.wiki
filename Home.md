@@ -13,3 +13,9 @@ Ruby Chess
 - [sebhtml/ruby_chess](https://github.com/sebhtml/ruby_chess)
 
 [Ruby Warrior](https://github.com/ryanb/ruby-warrior)
+
+https://github.com/olabini/paipr
+
+https://github.com/irock/sokoban-client
+
+https://github.com/cradle/rain
