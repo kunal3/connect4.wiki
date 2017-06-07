@@ -11,3 +11,5 @@ AI 4 Ruby
 
 Ruby Chess
 - [sebhtml/ruby_chess](https://github.com/sebhtml/ruby_chess)
+
+[Ruby Warrior](https://github.com/ryanb/ruby-warrior)
