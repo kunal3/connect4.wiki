@@ -16,6 +16,6 @@ Ruby Chess
 
 https://github.com/olabini/paipr
 
-https://github.com/irock/sokoban-client
-
 https://github.com/cradle/rain
+
+https://github.com/mechanicles/ruby-tictactoe
