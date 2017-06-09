@@ -19,3 +19,5 @@ https://github.com/olabini/paipr
 https://github.com/cradle/rain
 
 https://github.com/mechanicles/ruby-tictactoe
+
+http://tromp.github.io/go/legal.html
