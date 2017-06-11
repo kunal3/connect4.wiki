@@ -13,9 +13,12 @@ Ruby Chess
 - [sebhtml/ruby_chess](https://github.com/sebhtml/ruby_chess)
 
 SciRuby
-- [http://sciruby.com](http://sciruby.com/)
+- [sciruby.com](http://sciruby.com/)
 
-#### Miscellaneous
+Awesome Ruby
+- [awesome-ruby.com](http://awesome-ruby.com/)
+
+### Miscellaneous
 
 [Ruby Warrior](https://github.com/ryanb/ruby-warrior)
 
