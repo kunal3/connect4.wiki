@@ -12,6 +12,11 @@ AI 4 Ruby
 Ruby Chess
 - [sebhtml/ruby_chess](https://github.com/sebhtml/ruby_chess)
 
+SciRuby
+- [http://sciruby.com](http://sciruby.com/)
+
+#### Miscellaneous
+
 [Ruby Warrior](https://github.com/ryanb/ruby-warrior)
 
 https://github.com/olabini/paipr
